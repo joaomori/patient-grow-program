@@ -15,6 +15,13 @@
       "when": 1793112570781,
       "tag": "0001_get_affiliate_by_code",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796046060941,
+      "tag": "0002_amablia_database_compatibility",
+      "breakpoints": true
     }
   ]
 }
